@@ -11,6 +11,7 @@ const Job = ({ data }: JobProps) => (
   <article className="jobs-container">
     <header>
       <h4>
+        {data.logo && <img className="job-logo" src={data.logo} alt={`${data.company} logo`} />}
         <span className="chip chip-mint">
           {data.link ? <a href={data.link}>{data.company}</a> : data.company}
         </span>

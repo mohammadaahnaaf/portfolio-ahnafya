@@ -4,8 +4,9 @@ import type { Position } from '../../types';
 const positions: Position[] = [
   {
     company: 'Munchies',
-    position: 'Senior Frontend Engineer',
+    position: 'Senior Fullstack Engineer',
     link: 'https://www.munchiesbd.com',
+    logo: '/images/companies/munchies.png',
     daterange: 'Dec 2024 - Present',
     points: [
       'Developed a next-gen, futuristic UI for the customer web portal with **pixel-perfect** design matching.',
@@ -21,6 +22,7 @@ const positions: Position[] = [
     company: 'ILM.ai',
     position: 'Fullstack Engineer',
     link: 'https://ilmai.co.uk',
+    logo: '/images/companies/ilm-ai.svg',
     daterange: 'Jun 2026 - Aug 2026',
     points: [
       'Built student- and teacher-facing features for ILMINO, an **AI tutoring platform** aligned to the **UK GCSE, IGCSE, and A-Level** curricula.',
@@ -32,6 +34,7 @@ const positions: Position[] = [
     company: 'ACS Future School',
     position: 'Full Stack Engineer',
     link: 'https://www.acsfutureschool.com',
+    logo: '/images/companies/acs-future-school.png',
     daterange: 'Jan 2025 - Jun 2026',
     points: [
       'Developed dynamic dashboards and real-time data visualizations for distributed microservice systems handling **100,000+ user records**, keeping the UX seamless during peak loads of **250,000+ requests per second**.',
@@ -47,6 +50,7 @@ const positions: Position[] = [
     company: 'iGot.ai',
     position: 'Frontend Engineer',
     link: 'https://igot.ai/',
+    logo: '/images/companies/igot.svg',
     daterange: 'Mar 2025 - May 2025',
     points: [
       'Built interfaces for a **no-code enterprise platform** used to design and deploy custom **GenAI agents**.',
@@ -58,6 +62,7 @@ const positions: Position[] = [
     company: 'AI Trade Inc, USA',
     position: 'Frontend & UI UX Developer',
     link: 'https://www.aitrade.ai',
+    logo: '/images/companies/ai-trade.png',
     daterange: 'May 2024 - Oct 2024',
     points: [
       'Upgraded the user experience and enhanced the UI for improved **accessibility and engagement**.',
@@ -72,6 +77,7 @@ const positions: Position[] = [
     company: 'E-Testpaper',
     position: 'Frontend Developer',
     link: 'https://www.etestpaper.net/',
+    logo: '/images/companies/etestpaper.png',
     daterange: 'Jan 2024 - Apr 2024',
     points: [
       "Developed Bangladesh's **first digital test paper platform** for HSC/SSC students, covering **105+ subjects**.",
@@ -83,6 +89,7 @@ const positions: Position[] = [
     company: 'SevenTech',
     position: 'Frontend Developer',
     link: 'https://www.seventech.com.bd/',
+    logo: '/images/companies/seventech.png',
     daterange: 'May 2022 - Aug 2023',
     points: [
       "Built the e-commerce storefront for SevenTech, Bangladesh's exclusive **Redragon and Power Train** distributor for computer and gaming accessories.",
@@ -93,6 +100,7 @@ const positions: Position[] = [
   {
     company: 'Freelance Web Development',
     position: 'Frontend & UI UX Developer',
+    logo: '/images/companies/upwork.png',
     daterange: 'Mar 2022 - Present',
     points: [
       'Upgraded the user experience and enhanced the UI for improved **accessibility and engagement**.',

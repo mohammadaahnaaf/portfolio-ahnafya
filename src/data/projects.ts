@@ -77,6 +77,34 @@ const data: Project[] = [
     link: 'https://panshibd.com/',
     desc: 'The group website for Panshi BD, a Sylhet hospitality name serving since 2009 through **Panshi Restaurant**, **Panshi Inn** and **Panshi Bazar**. Visitors can explore each brand and find outlets by city across Sylhet, Sreemangal, Moulvibazar and Sunamganj, in **English, Bengali or Sylheti** (Syloti Nagri script).',
   },
+  {
+    title: 'Amar Khataa',
+    subtitle: 'AI Answer Marking for SSC',
+    image: 'images/projects/amarkhataa.png',
+    link: 'https://www.amarkhataa.com/',
+    desc: 'An SSC practice app in Bangla. Students write a CQ answer on paper and take a photo, and **AI marks it part by part** in seconds, with a real teacher reviewing when needed. It also has daily MCQ quizzes, timed model tests and an **AI teacher** to chat with, and parents get progress updates by **SMS**.',
+  },
+  {
+    title: 'WeBuildTech',
+    subtitle: 'Software for Education & Industry',
+    image: 'images/projects/webuildtech.png',
+    link: 'https://www.webuildtech.co/',
+    desc: 'A software company that automates the day-to-day of **cold storages, pharmaceutical companies** and growing businesses, replacing registers, spreadsheets and phone calls with one system for stock, sales, accounts, people and reporting. Built for web and mobile, in **Bangla and English**, hosted in the cloud or on-premises.',
+  },
+  {
+    title: 'Scholaro',
+    subtitle: 'School Website & Portal',
+    image: 'images/projects/scholaro.png',
+    link: 'https://scholaro.webuildtech.co/',
+    desc: 'A school website in **English and Bangla** plus one portal for **online admission**, attendance, exams and fees, for schools in Bangladesh. The office, teachers, parents and students each sign in to see their own part, and families can pay fees by **bKash, Nagad**, bank or cash.',
+  },
+  {
+    title: 'Tailoria',
+    subtitle: 'Made-to-Measure Tailoring',
+    image: 'images/projects/tailoria.png',
+    link: 'https://tailoria.webuildtech.co/',
+    desc: 'The website for a Dhaka tailor making shirts, panjabis, kameez and suits to measure since 1998, in **Bengali and English**. Customers can book a fitting, shop and track orders, and **Mezzario.AI** takes 20 body measurements from two photos in front of a mirror.',
+  },
 ];
 
 export default data;

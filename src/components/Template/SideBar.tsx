@@ -16,12 +16,11 @@ const fonts = [
 
 const roles: { label: string; tone: Tone }[] = [
   { label: 'Software Engineer', tone: 'peach' },
-  { label: 'Visual Product Designer', tone: 'lilac' },
-  { label: 'UI/UX Designer', tone: 'mint' },
-  { label: 'Futuristic Visionary Artist', tone: 'yellow' },
+  { label: 'Artist', tone: 'yellow' },
+  { label: 'UI/UX & Product Designer', tone: 'lilac' },
 ];
 
-const stack = ['React', 'NextJS', 'TypeScript', 'NodeJS'];
+const stack = ['React · NextJS · TS · Node'];
 
 function SideBar() {
   const router = useRouter();

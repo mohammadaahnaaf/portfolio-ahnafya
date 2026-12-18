@@ -627,6 +627,16 @@ $soft-shadow: 3px 3px 0 $ink;
 				text-transform: none;
 			}
 
+			.job-logo {
+				background: #fff;
+				border: solid 2px $ink;
+				box-shadow: 2px 2px 0 $ink;
+				height: 2.75rem;
+				max-width: 7rem;
+				object-fit: contain;
+				padding: 0.25rem;
+			}
+
 			.chip {
 				font-size: 0.85rem;
 			}

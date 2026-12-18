@@ -36,6 +36,7 @@ export interface Position {
   company: string;
   position: string;
   link?: string;
+  logo?: string;
   daterange: string;
   points: string[];
 }
