@@ -9,63 +9,41 @@ I'm a Senior Frontend Engineer at [Munchies](https://www.munchiesbd.com) and I t
 
 # Some history
 
-- My parents put a computer in my bedroom in 2007 when I was 9. It was an old Tandy that ran MS-DOS. My favorite games were Road Rash, The House of the Dead 2, Wolfenstein 3D, and GTA: Vice City. I had a mechanical keyboard and a turbo button. To this day, I still don't know what pressing the turbo button really did.
+- I got my first computer in 2007, when I was 9. My favorite games were Road Rash, The House of the Dead 2 and GTA: Vice City.
+- I did SSC (2016) and HSC (2018) in Science, at Ibn Taimiya School & College and Birshreshtha Munshi Abdur Rouf Public College.
+- At 18, in the summer before university, I finally started writing code, with Python.
+- In 2019, I started a BSc in Electronics & Communication Engineering (ECE) at National University, and finished in 2025.
+- In 2022, I started freelancing as a frontend and UI/UX developer, and joined [SevenTech](https://www.seventech.com.bd/) to build the storefront for Bangladesh's Redragon and Power Train distributor.
+- In 2024, I built and launched [E-Testpaper](https://www.etestpaper.net/), worked on trading dashboards for AI Trade Inc (USA), and joined [Munchies](https://www.munchiesbd.com).
+- In 2025, I joined [ACS Future School](https://www.acsfutureschool.com) to build its LMS, and built GenAI agent-builder interfaces at [iGot.ai](https://igot.ai/).
+- In 2026, I built AI tutoring features at [ILM.ai](https://ilmai.co.uk).
 
-- I still remember installing it from a floppy disk onto our brand new PC. It took years for me to send my first email.
+# Things I'm proud of
 
+- [E-Testpaper](https://www.etestpaper.net/), Bangladesh's first digital test paper: 100K+ downloads in 2 years and over 2 Cr BDT in revenue.
+- The [AFS LMS](https://acsfutureschool.com): 100K+ active users in its first 3 months, with "Curiosity", an AI study buddy that answers from the textbooks.
+- Real-time WebSocket dashboards serving 8,000+ concurrent users.
+- [MatchBD](https://www.matchbd.com/), an NID-verified matrimonial platform with 10,000+ users.
 
-- At 14, I discovered the mini-games hidden in Microsoft Office. I also beat Minesweeper on expert for the first time.
-
-- At 8, my parents bought me a Sony digital camera after I stole their SLR one too many times. It could fit 10 images to a floppy disk at a 0.3MP resolution. I still have it and it still works. I've been taking photographs ever since.
-
-<!-- - At 16, I built my first website with Microsoft FrontPage on our Pentium III [Gateway](https://en.wikipedia.org/wiki/Gateway,_Inc.). My website was terrible. -->
-
-- At 18, In the summer before University, I finally start writng code with Python.
-
-
-Ask me in person for other stories that I'm afraid to share with the internet.
+There's more on my [projects](/projects) page.
 
 # I like
 
 - Traveling
-- HangOut with Friends
+- Hanging out with friends
 - Space
 - Spring
-- [Books](https://www.goodreads.com/mdangelo)
-- Colored pencils ([Faber-Castell Polychromos](https://www.faber-castell.com/products/art-and-graphic/polychromos))
-- Podcasts ([The Daily](https://www.nytimes.com/column/the-daily), [Planet Money](https://www.npr.org/sections/money/), [The Indicator](https://www.npr.org/podcasts/510325/the-indicator-from-planet-money), [This American Life](https://www.thisamericanlife.org/), [99% Invisible](https://99percentinvisible.org/episodes/), [The Economist](http://radio.economist.com/), [Radiolab](https://www.wnycstudios.org/shows/radiolab), [Hidden Brain](https://www.npr.org/series/423302056/hidden-brain), [Inquiring Minds](https://inquiring.show), and others)
-- [Good design](/)
-- [Photography](https://instagram.com/dangelosaurus)
-
-<!-- # Travel / Geography
-
-- I am from originally from Buffalo, New York. I have since lived in Palo Alto, Mountain View, San Francisco, Seattle, and New York.
-- I've been to ~ 50 countries, some of which I have forgotten, and many of which I would like to revisit.
-- In 2016, I visited: Canada, Ethiopia, Austria, Germany, Belgium, Ireland, Northern Ireland, Italy, Romania, Sweden, Norway, Svalbard, Panama, Costa Rica, Uganda, Japan, and the UAE, mostly in that order.
-- In 2017, I visited: Canada, Japan, Denmark, Germany, Sweden, Estonia, Russia, the Netherlands, Belgium, the U.K., Spain, Iceland, France, Switzerland, Ethiopia, and Luxembourg.
-- In 2018, I visited: Canada, France, Italy, Israel, and the U.K.
-- In 2019, I visited: Canada, England, France, and Switzerland.
-- In 2020, I barely traveled 20 blocks. I stayed in New York and remodeled an apartment.
-- In 2021, I hope to start traveling again.
-- I am an Oregon Trail II enthusiast. -->
-
-# Fun facts
-
-- I almost always have a sketchbook with me and a [01 Sakura Pigma Micron Pen](https://www.sakuraofamerica.com/product/pigma-micron/).
-- I can't locate every country on a map.
-- I operate a [small angel fund](http://skepticalinvestments.biz/) with terrible returns.
-- I added this page because so many people complained that my site was just my resume.
+- Islamic geometric patterns and Arabic calligraphy (see my [artworks](/artworks))
+- Pixel-perfect, futuristic UI design
 
 # I dream of
 
-- I want to retired before 40
-- always finding inspiration.
-- enabling a brighter future.
-- doing best.
+- Retiring before 40.
+- Always finding inspiration.
+- Enabling a brighter future.
+- Doing my best.
 
-# Peoples I admire
+# People I admire
 
 - [SA Saharukh](https://saharukh.com/)
 - [Angela Yu](https://twitter.com/yu_angela)
-
-If we are friends and you feel like you belong on this list, you're probably right. I'm sorry I forgot about you. Pester me and I'll add you.

@@ -105,6 +105,13 @@ const data: Project[] = [
     link: 'https://tailoria.webuildtech.co/',
     desc: 'The website for a Dhaka tailor making shirts, panjabis, kameez and suits to measure since 1998, in **Bengali and English**. Customers can book a fitting, shop and track orders, and **Mezzario.AI** takes 20 body measurements from two photos in front of a mirror.',
   },
+  {
+    title: 'Cookspace Technologies',
+    subtitle: 'Software Studio (Canada)',
+    image: 'images/projects/cookspace.png',
+    link: 'https://www.cookspace.co/',
+    desc: 'The website for a **Canadian technology company** that builds mobile apps, web platforms, **AI solutions** and custom software for startups and growing businesses, from MVPs and UI/UX design to delivery and **cloud kitchen** platforms. Its live products include MatchBD, Munchies and Khata.',
+  },
 ];
 
 export default data;
